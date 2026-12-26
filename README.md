@@ -79,7 +79,7 @@ https://s.oxax.tv/1gwzGn4MT907Fl0tL0ntnw/37/1798330372/index.m3u8
 #EXTINF:-1,FAP TV BBW
 https://s.oxax.tv/vvsuYHUEzUk1IE65fQUyaw/38/1798330394/index.m3u8
 #EXTINF:-1,FAP TV Trans
-https://tvcdnpotok.com:81/On7z6tyaQTVRuICyyNtDJA/40/1798330457/index.m3u8
+https://tvcdnpotok.com:81/JJul_s8Pk8A4KyJjKjFA5w/40/1798330798/index.m3u8
 
 
 #EXTINF:-1,Rough
