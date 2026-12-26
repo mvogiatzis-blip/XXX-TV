@@ -38,7 +38,7 @@ https://s.oxax.tv/mo-iMP1SRbs6JBPhREGkLQ/59/1798274640/index.m3u8
 #EXTINF:-1,CineMan XXX2 HD
 https://s.oxax.tv/fvfVp6YXwoksl_Nvjek--g/58/1798274752/index.m3u8
 #EXTINF:-1,Brazzers TV
-https://s.oxax.tv/g61LPcahY2CquLcpBkdRag/46/1798274833/index.m3u8
+https://s.oxax.tv/Ojl-HyiB9SVB_IqjsYyOLw/2/1798276614/index.m3u8
 #EXTINF:-1,KinoXXX
 https://s.oxax.tv/bwWBbNJ21C5rF6X2fofIkQ/49/1798274969/index.m3u8
 #EXTINF:-1,Playboy TV
