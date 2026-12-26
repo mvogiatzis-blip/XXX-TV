@@ -29,6 +29,12 @@ http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
 http://212.102.38.45/live/test_basbes_hd_hevc/playlist.m3u8
 #EXTINF:-1,PRIVATE
 http://77.46.130.252:99/private
+#EXTINF:-1,ОХ-АХ HD
+https://s.oxax.tv/9KWLi4FKnsI-vEuzKLE3QQ/1/1798274357/index.m3u8
+#EXTINF:-1,SuperOne HD
+https://s.oxax.tv/M0f35l9NP5okgsHotHstjg/45/1798274472/index.m3u8
+
+
 
 
 
