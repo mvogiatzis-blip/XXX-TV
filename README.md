@@ -88,54 +88,6 @@ https://s.oxax.tv/vvsuYHUEzUk1IE65fQUyaw/38/1798330394/index.m3u8
 https://tvcdnpotok.com/Iz8G11OYc4hnB-e2PDxPYw/40/1798407995/index.m3u8
 
 
-#EXTINF:-1,Rough
-http://cdn.adultiptv.net/rough.m3u8
-#EXTINF:-1,Gangbang
-http://cdn.adultiptv.net/gangbang.m3u8
-#EXTINF:-1,Compilation
-http://cdn.adultiptv.net/compilation.m3u8
-#EXTINF:-1,Brunette
-http://cdn.adultiptv.net/brunette.m3u8
-#EXTINF:-1,Blonde
-http://cdn.adultiptv.net/blonde.m3u8
-#EXTINF:-1,Anal
-http://cdn.adultiptv.net/anal.m3u8
-#EXTINF:-1,Live Cams
-http://cdn.adultiptv.net/livecams.m3u8
-#EXTINF:-1,Russian
-http://cdn.adultiptv.net/russian.m3u8
-#EXTINF:-1,Russian r
-http://live.redtraffic.xyz/russian.m3u8
-#EXTINF:-1,Threesome
-http://cdn.adultiptv.net/threesome.m3u8
-#EXTINF:-1,Cuckold
-http://cdn.adultiptv.net/cuckold.m3u8
-#EXTINF:-1,Hardcore
-http://cdn.adultiptv.net/hardcore.m3u8
-#EXTINF:-1,Teen
-http://cdn.adultiptv.net/teen.m3u8
-#EXTINF:-1,Blowjob
-http://cdn.adultiptv.net/blowjob.m3u8
-#EXTINF:-1,POV
-http://cdn.adultiptv.net/pov.m3u8
-#EXTINF:-1,Latina
-http://cdn.adultiptv.net/latina.m3u8
-#EXTINF:-1,Interracial
-http://cdn.adultiptv.net/interracial.m3u8
-#EXTINF:-1,Big Ass
-http://cdn.adultiptv.net/bigass.m3u8
-#EXTINF:-1,Fetish
-http://cdn.adultiptv.net/fetish.m3u8
-#EXTINF:-1,Big Tits
-http://cdn.adultiptv.net/bigtits.m3u8
-#EXTINF:-1,Big Dick
-http://cdn.adultiptv.net/bigdick.m3u8
-#EXTINF:-1,MILF
-http://cdn.adultiptv.net/milf.m3u8
-#EXTINF:-1,Pornstar
-http://cdn.adultiptv.net/pornstar.m3u8
-
-
 #EXTINF:-1 CUID="116" number="2" tvg-id="772" tvg-name="772" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/CineMan%20ExExEx.png" group-title="XXX",CineMan ExExEx HD
 https://live.uspeh.my/8868/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 CUID="116" number="2" tvg-id="773" tvg-name="773" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/CineMan%20ExExEx%20TWO.png" group-title="XXX",CineMan ExExExTWO HD
@@ -183,7 +135,55 @@ https://live.uspeh.my/8128/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 CUID="116" number="2" tvg-id="553" tvg-name="553" arc-timeshift="0" arc-time="0" catchup-days="0" tvg-logo="https://icon.uspeh-bil.ru/icon/FrenchLover.png" group-title="XXX",FrenchLover
 https://live.uspeh.my/8393/video.m3u8?token=CnzFfhGywnYLtwQr
 
+
+#EXTINF:-1,Rough
+http://cdn.adultiptv.net/rough.m3u8
+#EXTINF:-1,Gangbang
+http://cdn.adultiptv.net/gangbang.m3u8
+#EXTINF:-1,Compilation
+http://cdn.adultiptv.net/compilation.m3u8
+#EXTINF:-1,Brunette
+http://cdn.adultiptv.net/brunette.m3u8
+#EXTINF:-1,Blonde
+http://cdn.adultiptv.net/blonde.m3u8
+#EXTINF:-1,Anal
+http://cdn.adultiptv.net/anal.m3u8
+#EXTINF:-1,Live Cams
+http://cdn.adultiptv.net/livecams.m3u8
+#EXTINF:-1,Russian
+http://cdn.adultiptv.net/russian.m3u8
+#EXTINF:-1,Russian r
+http://live.redtraffic.xyz/russian.m3u8
+#EXTINF:-1,Threesome
+http://cdn.adultiptv.net/threesome.m3u8
+#EXTINF:-1,Cuckold
+http://cdn.adultiptv.net/cuckold.m3u8
+#EXTINF:-1,Hardcore
+http://cdn.adultiptv.net/hardcore.m3u8
+#EXTINF:-1,Teen
+http://cdn.adultiptv.net/teen.m3u8
+#EXTINF:-1,Blowjob
+http://cdn.adultiptv.net/blowjob.m3u8
+#EXTINF:-1,POV
+http://cdn.adultiptv.net/pov.m3u8
+#EXTINF:-1,Latina
+http://cdn.adultiptv.net/latina.m3u8
+#EXTINF:-1,Interracial
+http://cdn.adultiptv.net/interracial.m3u8
+#EXTINF:-1,Big Ass
+http://cdn.adultiptv.net/bigass.m3u8
+#EXTINF:-1,Fetish
+http://cdn.adultiptv.net/fetish.m3u8
+#EXTINF:-1,Big Tits
+http://cdn.adultiptv.net/bigtits.m3u8
+#EXTINF:-1,Big Dick
+http://cdn.adultiptv.net/bigdick.m3u8
+#EXTINF:-1,MILF
+http://cdn.adultiptv.net/milf.m3u8
+#EXTINF:-1,Pornstar
+http://cdn.adultiptv.net/pornstar.m3u8
 #EXTINF:-1,Lesbian
 http://cdn.adultiptv.net/lesbian.m3u8
+
 
 
