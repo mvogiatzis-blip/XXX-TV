@@ -37,53 +37,53 @@ http://151.237.83.99:5500/PassionXXX
 
 
 #EXTINF:-1,ОХ-АХ HD
-https://s.oxax.tv/PpXYF8Z2IwHZEAlUlPVLfQ/1/1798329654/index.m3u8
+https://s.oxax.tv/7KEtxcP7K1of0UMqZ8guwA/1/1798416816/index.m3u8
 #EXTINF:-1,SuperOne HD
-https://s.oxax.tv/sKA64Mfd-5Pe_dfg9w7pjw/45/1798329698/index.m3u8
+https://s.oxax.tv/_jGdiiHk6xHqJ1ODNbRQtg/45/1798416849/index.m3u8
 #EXTINF:-1,CineMan XXX HD
-https://s.oxax.tv/ztG7_UsYKkagpKFQrtxqRQ/59/1798329729/index.m3u8
+https://s.oxax.tv/qRAOe2qLiIEwpojy_X1sTw/59/1798416874/index.m3u8
 #EXTINF:-1,CineMan XXX2 HD
-https://s.oxax.tv/7BTiAqerBIvSuKfkfOChXQ/58/1798329753/index.m3u8
+https://s.oxax.tv/Z9rbOFyNKBLznAVjZ98VRQ/58/1798416900/index.m3u8
 #EXTINF:-1,Brazzers TV
-https://s.oxax.tv/LSGrPK5ZVkBmu_Ylf9ZrjA/2/1798329778/index.m3u8
+https://s.oxax.tv/Bf-Hntp9x99uXzJIEjMN8g/46/1798416938/index.m3u8
 #EXTINF:-1,KinoXXX
-https://s.oxax.tv/GlSbsVTPHZSVcney4Kmm7g/49/1798329840/index.m3u8
+https://s.oxax.tv/QHDE6khTW5oBbuUs3NWdwg/49/1798416957/index.m3u8
 #EXTINF:-1,Playboy TV
-https://s.oxax.tv/07stHid10e6-YMEZ7JVkGg/6/1798329874/index.m3u8
+https://s.oxax.tv/N43N0h7-amKOeaqMsyjhtg/6/1798416982/index.m3u8
 #EXTINF:-1,Vivid Red HD 
-https://s.oxax.tv/_ym8D-UEGsImSLE9faOELw/7/1798329894/index.m3u8
+https://s.oxax.tv/fuu_BHuIwlEqgyE-OD5UAw/7/1798416998/index.m3u8
 #EXTINF:-1,Hustler HD
-https://s.oxax.tv/eNtTX4I7huGwZjJSkIg1Kw/10/1798329944/index.m3u8
+https://s.oxax.tv/_UgHiiFSmRaxvtUw4Ev6bQ/10/1798417026/index.m3u8
 #EXTINF:-1,Private TV
-https://s.oxax.tv/IIRUsXq4KXE0VcfBByH1bw/11/1798330025/index.m3u8
+https://s.oxax.tv/ImPgwDyGtNFrp2X_KOrOMw/11/1798417045/index.m3u8
 #EXTINF:-1,Redlight HD
-https://s.oxax.tv/yq9OHoVqPzbWS9ij1pk1_A/12/1798330052/index.m3u8
+https://s.oxax.tv/sH3J6jhhuNEDHoVo7IE1ng/12/1798417062/index.m3u8
 #EXTINF:-1,Penthouse Gold HD
-https://s.oxax.tv/shNTOJOm5o4NVazyZSXz_w/39/1798330076/index.m3u8
+https://s.oxax.tv/yfHth4Y2XI_SJu7Fy4CZHw/39/1798417080/index.m3u8
 #EXTINF:-1,Penthouse Quickies
-https://s.oxax.tv/xSP8QFN22o5TsmhI8utw_g/16/1798330106/index.m3u8
+https://s.oxax.tv/C_ZeSjfGj2tpuwL7MvtSBw/16/1798417105/index.m3u8
 #EXTINF:-1,Extasy HD
-https://s.oxax.tv/amgedPy3bUDG9ROo6qEDnw/29/1798330176/index.m3u8
+https://s.oxax.tv/3l3CBtmjtlSG4ta3hnWoYw/29/1798417130/index.m3u8
 #EXTINF:-1,XXL 
-https://s.oxax.tv/VYztgQR0U9lber2pAyaEDQ/30/1798330204/index.m3u8
+https://s.oxax.tv/tJY_7BYMkqrOZdzZRhrm-A/30/1798417146/index.m3u8
 #EXTINF:-1,FAP TV 2 
-https://s.oxax.tv/eZH_ekVXJXfivKdaAk68ww/26/1798330226/index.m3u8
+https://s.oxax.tv/eSRk_epewYHqaD5L_HtfAA/26/1798417166/index.m3u8
 #EXTINF:-1,FAP TV 3
-https://s.oxax.tv/YbojkrKw9vgC4zy4z7LOEg/27/1798330253/index.m3u8
+https://s.oxax.tv/aDwK4tYkB6EKdv9J7HUUYg/27/1798417182/index.m3u8
 #EXTINF:-1,FAP TV 4
-https://s.oxax.tv/LpqU2Ub_v9xvMN8niQ9sPQ/28/1798330278/index.m3u8
+https://s.oxax.tv/6EizkG0D2_CTpxE28fBMdQ/28/1798417197/index.m3u8
 #EXTINF:-1,FAP TV Parody 
-https://s.oxax.tv/l579jlMWjctSrRWcfdQRCA/32/1798330300/index.m3u8
+https://s.oxax.tv/fQkan2sIXIySkaPNXpSWMA/32/1798417213/index.m3u8
 #EXTINF:-1,FAP TV Compilation
-https://s.oxax.tv/hGW1zM6SQaa8DFt57T2scA/34/1798330319/index.m3u8
+https://s.oxax.tv/88H39G-lw0JCk_mixj1Aog/34/1798417232/index.m3u8
 #EXTINF:-1,FAP TV Anal
-https://s.oxax.tv/XlE3ZTZoutnNVXHY8PX5ow/35/1798330337/index.m3u8
+https://s.oxax.tv/IQ20A2Ow_FOhFkm5wmuk1g/35/1798417255/index.m3u8
 #EXTINF:-1,FAP TV Teens
-https://s.oxax.tv/CvjGwb23X18X8JZIhb7yKQ/36/1798330356/index.m3u8
+https://s.oxax.tv/eSFZlIbhhmPoRWQOC7Zeqw/36/1798417274/index.m3u8
 #EXTINF:-1,FAP TV Lesbian
-https://s.oxax.tv/1gwzGn4MT907Fl0tL0ntnw/37/1798330372/index.m3u8
+https://s.oxax.tv/lzpi85VxLy6MciMXZj-aFQ/37/1798417293/index.m3u8
 #EXTINF:-1,FAP TV BBW
-https://s.oxax.tv/vvsuYHUEzUk1IE65fQUyaw/38/1798330394/index.m3u8
+https://s.oxax.tv/qDttQRXkLxfOBV2PDokolQ/38/1798417313/index.m3u8
 #EXTINF:-1,FAP TV Trans
 https://tvcdnpotok.com/Iz8G11OYc4hnB-e2PDxPYw/40/1798407995/index.m3u8
 
