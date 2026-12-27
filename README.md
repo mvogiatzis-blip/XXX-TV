@@ -29,6 +29,12 @@ http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
 http://212.102.38.45/live/test_basbes_hd_hevc/playlist.m3u8
 #EXTINF:-1,PRIVATE
 http://77.46.130.252:99/private
+#EXTINF:-1,XXL
+https://78.108.251.7/XXL/index.m3u8
+#EXTINF:-1,PassionXXX
+http://151.237.83.99:5500/PassionXXX
+
+
 
 #EXTINF:-1,ОХ-АХ HD
 https://s.oxax.tv/PpXYF8Z2IwHZEAlUlPVLfQ/1/1798329654/index.m3u8
@@ -79,7 +85,7 @@ https://s.oxax.tv/1gwzGn4MT907Fl0tL0ntnw/37/1798330372/index.m3u8
 #EXTINF:-1,FAP TV BBW
 https://s.oxax.tv/vvsuYHUEzUk1IE65fQUyaw/38/1798330394/index.m3u8
 #EXTINF:-1,FAP TV Trans
-https://tvcdnpotok.com:81/JJul_s8Pk8A4KyJjKjFA5w/40/1798330798/index.m3u8
+https://tvcdnpotok.com/Iz8G11OYc4hnB-e2PDxPYw/40/1798407995/index.m3u8
 
 
 #EXTINF:-1,Rough
