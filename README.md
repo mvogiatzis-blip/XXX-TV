@@ -134,9 +134,9 @@ https://s.oxax.tv/e5vR4rDV-fhuhxOwhYbbwA/1/1798467796/index.m3u8
 #EXTINF:-1,SuperOne HD
 https://s.oxax.tv/gtb3qZUd03kNk3PdmYoGJQ/45/1798467918/index.m3u8
 #EXTINF:-1,CineMan XXX HD
-https://s.oxax.tv/fMCUfZezKiMGS8RYXGQpJQ/59/1798468049/index.m3u8
+https://ser.pokaz.me/ddThk5h2a-bVosCtmcO_Qw/59/1798486872/index.m3u8
 #EXTINF:-1,CineMan XXX2 HD
-https://s.oxax.tv/IlF2Oc_A1u5pI7EXBW6VFA/58/1798468071/index.m3u8
+https://ser.pokaz.me/hDByjozqGOD5cNB1Ng78vA/58/1798486827/index.m3u8
 #EXTINF:-1,Brazzers TV
 https://s.oxax.tv/Yt-U66RfTKa_FhxtATxCew/2/1798469000/index.m3u8
 #EXTINF:-1,KinoXXX
