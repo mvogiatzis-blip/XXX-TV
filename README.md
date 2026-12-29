@@ -130,53 +130,53 @@ http://cdn.adultiptv.net/lesbian.m3u8
 
 
 #EXTINF:-1,ОХ-АХ HD
-https://s.oxax.tv/e5vR4rDV-fhuhxOwhYbbwA/1/1798467796/index.m3u8
+https://tvcdnpotok.com/O5TB9aypPYcU12HjNmcfNw/1/1798558299/index.m3u8
 #EXTINF:-1,SuperOne HD
-https://s.oxax.tv/gtb3qZUd03kNk3PdmYoGJQ/45/1798467918/index.m3u8
+https://tvcdnpotok.com/UbKtbKULc7Ub3JLgwIHidA/45/1798558326/index.m3u8
 #EXTINF:-1,CineMan XXX HD
-https://ser.pokaz.me/ddThk5h2a-bVosCtmcO_Qw/59/1798486872/index.m3u8
+https://tvcdnpotok.com/qge5br2C-FwTQZ4i_6S4Yw/59/1798558359/index.m3u8
 #EXTINF:-1,CineMan XXX2 HD
-https://ser.pokaz.me/hDByjozqGOD5cNB1Ng78vA/58/1798486827/index.m3u8
+https://tvcdnpotok.com/vVcDMp0oQNYohrg33WTH0g/58/1798558383/index.m3u8
 #EXTINF:-1,Brazzers TV
-https://s.oxax.tv/Yt-U66RfTKa_FhxtATxCew/2/1798469000/index.m3u8
+https://s.oxax.tv/I9YRs_V7aUuM2GeRYhcfGA/2/1798558451/index.m3u8
 #EXTINF:-1,KinoXXX
-https://s.oxax.tv/2GlH7daym5yaJU5nth8LkQ/49/1798469074/index.m3u8
+https://tvcdnpotok.com/fZZpGwnvFIfPKw1SXnq2dQ/49/1798558493/index.m3u8
 #EXTINF:-1,Playboy TV
-https://s.oxax.tv/R2Qbb9fbsCIvMBmW2NVsJQ/6/1798469155/index.m3u8
+https://tvcdnpotok.com/hl2ZatGMfcXSKm7ASH21sw/6/1798558592/index.m3u8
 #EXTINF:-1,Vivid Red HD 
-https://s.oxax.tv/dg6f7vRlu8NEUMsJ7Znh4Q/7/1798469175/index.m3u8
+https://tvcdnpotok.com/P8y2CrOUoThFroN38NZyyg/7/1798558612/index.m3u8
 #EXTINF:-1,Hustler HD
-https://s.oxax.tv/BxgR8gMwi1HnOQ9rquVRwg/10/1798469212/index.m3u8
+https://tvcdnpotok.com/ppDJAyqISvB7S-LMTbjFjA/10/1798558634/index.m3u8
 #EXTINF:-1,Private TV
-https://s.oxax.tv/-tG1JSnuZtUF0K-sTBGWGQ/11/1798469279/index.m3u8
+https://tvcdnpotok.com/2EGjax2tzBi5Gf4D-WidDQ/11/1798558763/index.m3u8
 #EXTINF:-1,Redlight HD
-https://s.oxax.tv/OASYmzCT-LzZtu3DKtXfsw/12/1798469669/index.m3u8
+https://tvcdnpotok.com/k8uwbWo00FdoSArmdB2m0g/12/1798558788/index.m3u8
 #EXTINF:-1,Penthouse Gold HD
-https://s.oxax.tv/8fqHBhe6rEG29A2jKez_xQ/39/1798469690/index.m3u8
+https://tvcdnpotok.com/6dvFwmIVmPtimVI7SQXMQw/39/1798559122/index.m3u8
 #EXTINF:-1,Penthouse Quickies
-https://s.oxax.tv/b-1RMogR2SB0CFoXFtUmYA/16/1798469717/index.m3u8
+https://tvcdnpotok.com/Hznpz0oFgc86XHOgHqd5fQ/16/1798559153/index.m3u8
 #EXTINF:-1,Extasy HD
-https://s.oxax.tv/PpWC-s6_teWE9qtJNrSafw/29/1798469825/index.m3u8
+https://s.oxax.tv/h0Ymx9Z5jKNW8wFRatNKew/29/1798559216/index.m3u8
 #EXTINF:-1,XXL 
-https://s.oxax.tv/b169bifMugkJ8PsE7cGWnw/30/1798469847/index.m3u8
+https://tvcdnpotok.com/R30K3rdVyBxJz-zFhxPBcg/30/1798559251/index.m3u8
 #EXTINF:-1,FAP TV 2 
-https://s.oxax.tv/NV-3GjAd-ir_fWsLEfv8tw/26/1798469870/index.m3u8
+https://tvcdnpotok.com/Rpb9JHtRSqczev3fmVUU0A/26/1798559277/index.m3u8
 #EXTINF:-1,FAP TV 3
-https://s.oxax.tv/mWnkNKwp8LZbNOQib1MUlA/27/1798469888/index.m3u8
+https://tvcdnpotok.com/ZqEg8LExG_qwvg6Gl5pj_A/27/1798559298/index.m3u8
 #EXTINF:-1,FAP TV 4
-https://s.oxax.tv/QEJ_cbx_Zt6Bfoyf4s2-WQ/28/1798469912/index.m3u8
+https://tvcdnpotok.com/iqWc7Iqs0pu2Ay66dBsfpA/28/1798559314/index.m3u8
 #EXTINF:-1,FAP TV Parody 
-https://s.oxax.tv/c04tFicQHxe3acfJphnOug/32/1798469938/index.m3u8
+https://tvcdnpotok.com/bj0kIg8ndvz_5COWq9QaBA/32/1798559335/index.m3u8
 #EXTINF:-1,FAP TV Compilation
-https://s.oxax.tv/OV9976zbqGdZ8tMaFWutAA/34/1798469958/index.m3u8
+https://tvcdnpotok.com/kkauDXS-UYzv_yZ1P1csLQ/34/1798559352/index.m3u8
 #EXTINF:-1,FAP TV Anal
-https://s.oxax.tv/sodCdUWKgsv1WfFKzvRNaA/35/1798469978/index.m3u8
+https://tvcdnpotok.com/GYi4Ley9xGcs2M90BN1Rhw/35/1798559378/index.m3u8
 #EXTINF:-1,FAP TV Teens
-https://s.oxax.tv/l_FoYx1Q1iJzqpZ8YjgCyw/36/1798470001/index.m3u8
+https://tvcdnpotok.com/1eSkeO4KwtrCv-ZpLbEMUQ/36/1798559396/index.m3u8
 #EXTINF:-1,FAP TV Lesbian
-https://s.oxax.tv/yX7rkBUSfx1r8xe62hjTqw/37/1798470027/index.m3u8
+https://tvcdnpotok.com/GxsRiXtYFkhCShcx-fBrmg/37/1798559413/index.m3u8
 #EXTINF:-1,FAP TV BBW
-https://s.oxax.tv/ctemno0fP6lNUQB6l4rS-Q/38/1798470048/index.m3u8
+https://tvcdnpotok.com/MJMfY7rQeK1TtEV1wtrOOA/38/1798559432/index.m3u8
 #EXTINF:-1,FAP TV Trans
-https://tvcdnpotok.com/vESsya9zcX4dw1NeSOuZDA/40/1798470080/index.m3u8
+https://tvcdnpotok.com/vNsAUMNmX3Fi_1HXudZVYw/40/1798559455/index.m3u8
 
