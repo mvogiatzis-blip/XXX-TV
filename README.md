@@ -130,17 +130,17 @@ http://cdn.adultiptv.net/lesbian.m3u8
 
 
 #EXTINF:-1,ОХ-АХ HD
-https://tvcdnpotok.com/O5TB9aypPYcU12HjNmcfNw/1/1798558299/index.m3u8
+https://s.oxax.tv/3RI35m1p6jt-nWYUpXnIMg/1/1798852583/index.m3u8
 #EXTINF:-1,SuperOne HD
-https://tvcdnpotok.com/UbKtbKULc7Ub3JLgwIHidA/45/1798558326/index.m3u8
+https://s.oxax.tv/9oCFcRvHrZBh29XlilTa1g/45/1798852608/index.m3u8
 #EXTINF:-1,CineMan XXX HD
-https://tvcdnpotok.com/qge5br2C-FwTQZ4i_6S4Yw/59/1798558359/index.m3u8
+https://s.oxax.tv/vHYKlCaxkzwzkJMfNpKCsg/59/1798852632/index.m3u8
 #EXTINF:-1,CineMan XXX2 HD
-https://tvcdnpotok.com/vVcDMp0oQNYohrg33WTH0g/58/1798558383/index.m3u8
+https://s.oxax.tv/IhOuzIJvRoq-QbDP8C_Gtw/58/1798852655/index.m3u8
 #EXTINF:-1,Brazzers TV
-https://s.oxax.tv/I9YRs_V7aUuM2GeRYhcfGA/2/1798558451/index.m3u8
+https://s.oxax.tv/6cI5cJyheXfEIx901mR51A/2/1798852679/index.m3u8
 #EXTINF:-1,KinoXXX
-https://tvcdnpotok.com/fZZpGwnvFIfPKw1SXnq2dQ/49/1798558493/index.m3u8
+https://tvcdnpotok.com/EtyfY-Zl6NBhz-2xsu_LNQ/49/1798852513/index.m3u8
 #EXTINF:-1,Playboy TV
 https://tvcdnpotok.com/hl2ZatGMfcXSKm7ASH21sw/6/1798558592/index.m3u8
 #EXTINF:-1,Vivid Red HD 
@@ -156,27 +156,29 @@ https://tvcdnpotok.com/6dvFwmIVmPtimVI7SQXMQw/39/1798559122/index.m3u8
 #EXTINF:-1,Penthouse Quickies
 https://tvcdnpotok.com/Hznpz0oFgc86XHOgHqd5fQ/16/1798559153/index.m3u8
 #EXTINF:-1,Extasy HD
-https://s.oxax.tv/h0Ymx9Z5jKNW8wFRatNKew/29/1798559216/index.m3u8
+https://tvcdnpotok.com/i1JrDa_2EpCJQRzI26ajaw/29/1798852449/index.m3u8
 #EXTINF:-1,XXL 
 https://tvcdnpotok.com/R30K3rdVyBxJz-zFhxPBcg/30/1798559251/index.m3u8
+#EXTINF:-1,Pink O TV
+https://tvcdnpotok.com/bW2CO4SHbIEM-IEebMsGUg/22/1798852362/index.m3u8
 #EXTINF:-1,FAP TV 2 
-https://tvcdnpotok.com/Rpb9JHtRSqczev3fmVUU0A/26/1798559277/index.m3u8
+https://s.oxax.tv/xFwkjPv_zX0NaxRTY6QR1Q/26/1798852758/index.m3u8
 #EXTINF:-1,FAP TV 3
-https://tvcdnpotok.com/ZqEg8LExG_qwvg6Gl5pj_A/27/1798559298/index.m3u8
+https://s.oxax.tv/txWwgfJFbjfRmR8ZFvX9tA/27/1798852787/index.m3u8
 #EXTINF:-1,FAP TV 4
-https://tvcdnpotok.com/iqWc7Iqs0pu2Ay66dBsfpA/28/1798559314/index.m3u8
+https://s.oxax.tv/MP9lCPZwF8Yz3FNTAcQrbw/28/1798852808/index.m3u8
 #EXTINF:-1,FAP TV Parody 
-https://tvcdnpotok.com/bj0kIg8ndvz_5COWq9QaBA/32/1798559335/index.m3u8
+https://s.oxax.tv/u3unu8jsrq0bnsMoxcpiDg/32/1798852830/index.m3u8
 #EXTINF:-1,FAP TV Compilation
-https://tvcdnpotok.com/kkauDXS-UYzv_yZ1P1csLQ/34/1798559352/index.m3u8
+https://s.oxax.tv/GaxZAx7mbE5QNiKerDw2LA/34/1798852851/index.m3u8
 #EXTINF:-1,FAP TV Anal
-https://tvcdnpotok.com/GYi4Ley9xGcs2M90BN1Rhw/35/1798559378/index.m3u8
+https://s.oxax.tv/4dhuK4Zqyic7ldd1buZv-A/35/1798852871/index.m3u8
 #EXTINF:-1,FAP TV Teens
-https://tvcdnpotok.com/1eSkeO4KwtrCv-ZpLbEMUQ/36/1798559396/index.m3u8
+https://s.oxax.tv/YgLzlaBjTXQXZ4I3e4JYWA/36/1798852901/index.m3u8
 #EXTINF:-1,FAP TV Lesbian
-https://tvcdnpotok.com/GxsRiXtYFkhCShcx-fBrmg/37/1798559413/index.m3u8
+https://s.oxax.tv/Wb8WV8PMKBkVy7KUYJ-hlg/37/1798852923/index.m3u8
 #EXTINF:-1,FAP TV BBW
-https://tvcdnpotok.com/MJMfY7rQeK1TtEV1wtrOOA/38/1798559432/index.m3u8
+https://s.oxax.tv/ZeV9SuereRIFVk4dS1knrw/38/1798852944/index.m3u8
 #EXTINF:-1,FAP TV Trans
-https://tvcdnpotok.com/vNsAUMNmX3Fi_1HXudZVYw/40/1798559455/index.m3u8
+https://tvcdnpotok.com/vA9-DlbQp4yfTQqOaqAXrA/40/1798852292/index.m3u8
 
