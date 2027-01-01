@@ -158,7 +158,7 @@ https://tvcdnpotok.com/Hznpz0oFgc86XHOgHqd5fQ/16/1798559153/index.m3u8
 #EXTINF:-1,Extasy HD
 https://tvcdnpotok.com/i1JrDa_2EpCJQRzI26ajaw/29/1798852449/index.m3u8
 #EXTINF:-1,XXL 
-https://tvcdnpotok.com/R30K3rdVyBxJz-zFhxPBcg/30/1798559251/index.m3u8
+https://tvcdnpotok.com/wmkrxXP71oe4L6QOUo-k3w/30/1798853013/index.m3u8
 #EXTINF:-1,Pink O TV
 https://tvcdnpotok.com/bW2CO4SHbIEM-IEebMsGUg/22/1798852362/index.m3u8
 #EXTINF:-1,FAP TV 2 
